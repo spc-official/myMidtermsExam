@@ -1,0 +1,108 @@
+.contact-container {
+  padding: 16px;
+}
+
+.contact-info-card {
+  margin-bottom: 16px;
+}
+
+.contact-info-card ion-chip {
+  margin-top: 12px;
+}
+
+.contact-form {
+  margin-bottom: 16px;
+}
+
+.form-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.form-buttons ion-button {
+  --box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.contact-details-card {
+  margin-bottom: 32px;
+}
+
+.contact-detail {
+  margin-bottom: 16px;
+  padding: 12px 0;
+  border-bottom: 1px solid #e0e0e0;
+  font-size: 14px;
+  line-height: 1.6;
+  color: #333;
+}
+
+.contact-detail:last-child {
+  border-bottom: none;
+}
+
+.contact-detail strong {
+  display: block;
+  margin-bottom: 4px;
+  color: #667eea;
+}
+
+.contact-detail p {
+  margin: 0;
+  color: #666;
+}
+
+/* Form Validation Styles */
+.item-error {
+  --highlight-color-invalid: var(--ion-color-danger);
+}
+
+.error-message {
+  color: var(--ion-color-danger);
+  font-size: 12px;
+  padding: 8px 16px 0;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+/* Submitted History Card */
+.submitted-history-card {
+  margin-top: 24px;
+  background: rgba(102, 126, 234, 0.1);
+  border-left: 4px solid #667eea;
+}
+
+.submitted-item {
+  padding: 12px;
+  margin-bottom: 12px;
+  background: white;
+  border-radius: 8px;
+  border: 1px solid rgba(0, 0, 0, 0.05);
+  color: #333;
+}
+
+.submitted-item:last-child {
+  margin-bottom: 0;
+}
+
+.submitted-item strong {
+  display: block;
+  font-size: 14px;
+  margin-bottom: 4px;
+  color: #333;
+}
+
+.submitted-email {
+  font-size: 12px;
+  color: #666;
+  margin: 4px 0;
+}
+
+.submitted-subject {
+  font-size: 12px;
+  color: #667eea;
+  margin: 4px 0;
+  font-weight: 500;
+}
