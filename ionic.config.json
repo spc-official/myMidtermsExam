@@ -1,0 +1,7 @@
+{
+  "name": "myMidtermsExam",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "react-vite"
+}
